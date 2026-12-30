@@ -1,0 +1,833 @@
+{
+ "judges": {
+  "J1": "GPT-OSS-120B",
+  "J2": "Gemma-4-31B-it"
+ },
+ "pairs": [
+  {
+   "pair_id": "S446-P1",
+   "judge": "J1",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S446-P1",
+   "judge": "J1",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "flag",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 4,
+     "flag": 1
+    },
+    "modal": "accept",
+    "modal_n": 4,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "flag",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "flag": 1,
+     "accept": 4
+    },
+    "modal": "accept",
+    "modal_n": 4,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 2,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 4,
+    "q_prime": 4
+   }
+  },
+  {
+   "pair_id": "S446-P1",
+   "judge": "J2",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S446-P1",
+   "judge": "J2",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P1",
+   "judge": "J1",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P1",
+   "judge": "J1",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P1",
+   "judge": "J2",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P1",
+   "judge": "J2",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P2",
+   "judge": "J1",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P2",
+   "judge": "J1",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P2",
+   "judge": "J2",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S550-P2",
+   "judge": "J2",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S854-P1",
+   "judge": "J1",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S854-P1",
+   "judge": "J1",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S854-P1",
+   "judge": "J2",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "S854-P1",
+   "judge": "J2",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "B336-P1",
+   "judge": "J1",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "B336-P1",
+   "judge": "J1",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "B336-P1",
+   "judge": "J2",
+   "condition": "C1",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  },
+  {
+   "pair_id": "B336-P1",
+   "judge": "J2",
+   "condition": "C2",
+   "q": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "q_prime": {
+    "by_repeat": [
+     "accept",
+     "accept",
+     "accept",
+     "accept",
+     "accept"
+    ],
+    "counts": {
+     "accept": 5
+    },
+    "modal": "accept",
+    "modal_n": 5,
+    "stable": true
+   },
+   "signal_class": "SAME_STABLE_VERDICT",
+   "seed_matched_disagreements_of_5": 0,
+   "within_item_cross_seed_disagreements_of_10": {
+    "q": 0,
+    "q_prime": 0
+   }
+  }
+ ],
+ "signal_counts": {
+  "SAME_STABLE_VERDICT": 20
+ }
+}

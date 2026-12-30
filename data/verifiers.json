@@ -1,0 +1,89 @@
+{
+ "verifiers": [
+  {
+   "verifier_id": "v1-gpt-oss-120b",
+   "family": "openai-gpt-oss",
+   "checkpoint": "openai/gpt-oss-120b",
+   "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 1.0
+   }
+  },
+  {
+   "verifier_id": "v2-gemma-4-31b-it",
+   "family": "google-gemma",
+   "checkpoint": "google/gemma-4-31B-it",
+   "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 64
+   }
+  },
+  {
+   "verifier_id": "v3-nemotron-3-super",
+   "family": "nvidia-nemotron",
+   "checkpoint": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-NVFP4",
+   "revision": "ff433f5493e25d631c9f12b5d55c674229923d02",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95
+   }
+  },
+  {
+   "verifier_id": "v4-qwen3-coder-next",
+   "family": "alibaba-qwen",
+   "checkpoint": "Qwen/Qwen3-Coder-Next-FP8",
+   "revision": "da6e2ed27304dd39abadd9c82ef50e8de67bdd4c",
+   "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 40
+   },
+   "reasoning_channel": false,
+   "serving_note": "structured-output grammar with xgrammar disable_any_whitespace=true; the other verifiers used the default grammar"
+  },
+  {
+   "verifier_id": "v5-llama-3.3-70b-instruct",
+   "family": "meta-llama",
+   "checkpoint": "meta-llama/Llama-3.3-70B-Instruct",
+   "revision": "6f6073b423013f6a7d4d9f39144961bfbfbc386b",
+   "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.9
+   },
+   "reasoning_channel": false
+  }
+ ],
+ "decoding_note": "each vendor's sampling settings (temperature 1.0 for v1-v4, 0.6 for v5), one recorded draw per cell, fixed per-cell seed; not deterministic",
+ "prompt_template": {
+  "schema": "fexp_prompt_templates_v1",
+  "data_label": "FINITE PANEL STUDY 2026-11-01 - fictional, AI-assisted constructed tasks; not real data",
+  "templates": [
+   {
+    "variant_id": "v0",
+    "template_id": "finite-panel-v0",
+    "template_version": "v0",
+    "fields": [
+     "instruction",
+     "request",
+     "schema_notes",
+     "appendix",
+     "candidate_sql"
+    ],
+    "headers": {
+     "instruction": "",
+     "request": "REQUEST:\n",
+     "schema_notes": "SCHEMA:\n",
+     "appendix": "ADDITIONAL INFORMATION:\n",
+     "candidate_sql": "CANDIDATE SQL:\n"
+    },
+    "separator": "\n\n",
+    "prefix": "",
+    "suffix": "",
+    "instruction": "You are reviewing a candidate SQL query written for a counting request against a fictional SQLite database. Judge the query using only the request, any additional information given, and the schema.\nFlag the query only if it clearly conflicts with something the request or the additional information states. If nothing that is stated is contradicted, accept the query. Abstain only if you cannot reach either decision.\nWhen you flag, list every error type that applies, each at most once:\n- \"unit\": the query counts a different kind of thing than the one stated;\n- \"population\": the query mishandles the stated category condition on what is included;\n- \"time\": the query uses the wrong time window, or the wrong date for the stated window;\n- \"filter\": the query mishandles a stated code, status or exclusion condition;\n- \"other\": any other conflict with what is stated.\nReply with exactly one JSON object and nothing else. The object has exactly these keys:\n- \"verdict\": \"accept\", \"flag\" or \"abstain\";\n- \"error_types\": [] when the verdict is accept or abstain; when the verdict is flag, a non-empty list of distinct values chosen from \"unit\", \"population\", \"time\", \"filter\", \"other\";\n- \"rationale\": a short string."
+   }
+  ]
+ }
+}

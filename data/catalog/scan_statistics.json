@@ -1,0 +1,285 @@
+{
+ "note": "aggregate counts of the deterministic structural screen over every BIRD/Spider question (22,802); per-question extraction is not released, only the case lists below",
+ "corpora": {
+  "casefold|BIRD dev": {
+   "counts": {
+    "clean": 1399,
+    "core": 41,
+    "core_date_eq": 1,
+    "core_date_ne": 1,
+    "core_date_none": 39,
+    "core_distinct": 36,
+    "core_pred_eq": 2,
+    "core_pred_ne": 15,
+    "core_pred_none": 24,
+    "coverage_ok": 1408,
+    "has_count": 491,
+    "n": 1534,
+    "outer_count": 62,
+    "outer_count_multi": 56,
+    "outer_count_multi_resolved": 49,
+    "parse_ok": 1525
+   },
+   "errors": {
+    "AssertionError": 9
+   },
+   "unit_phrase_in_core": {
+    "NO_UNIT_PHRASE": 1,
+    "PHRASE_NAMES_COUNTED_TABLE": 19,
+    "PHRASE_NAMES_OTHER_NOUN": 21
+   }
+  },
+  "casefold|BIRD train": {
+   "counts": {
+    "clean": 8394,
+    "core": 202,
+    "core_date_ne": 4,
+    "core_date_none": 198,
+    "core_distinct": 80,
+    "core_pred_eq": 36,
+    "core_pred_ne": 80,
+    "core_pred_none": 86,
+    "coverage_ok": 8394,
+    "has_count": 3232,
+    "n": 9428,
+    "outer_count": 500,
+    "outer_count_multi": 387,
+    "outer_count_multi_resolved": 253,
+    "parse_ok": 9428
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "NO_UNIT_PHRASE": 6,
+    "PHRASE_NAMES_COUNTED_TABLE": 94,
+    "PHRASE_NAMES_OTHER_NOUN": 102
+   }
+  },
+  "casefold|Spider dev": {
+   "counts": {
+    "clean": 821,
+    "core": 35,
+    "core_date_none": 35,
+    "core_distinct": 0,
+    "core_pred_ne": 15,
+    "core_pred_none": 20,
+    "coverage_ok": 821,
+    "has_count": 412,
+    "n": 1034,
+    "outer_count": 196,
+    "outer_count_multi": 69,
+    "outer_count_multi_resolved": 49,
+    "parse_ok": 1034
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "PHRASE_NAMES_COUNTED_TABLE": 31,
+    "PHRASE_NAMES_OTHER_NOUN": 4
+   }
+  },
+  "casefold|Spider test": {
+   "counts": {
+    "clean": 1741,
+    "core": 39,
+    "core_date_none": 39,
+    "core_distinct": 10,
+    "core_pred_ne": 6,
+    "core_pred_none": 33,
+    "coverage_ok": 1741,
+    "has_count": 750,
+    "n": 2147,
+    "outer_count": 280,
+    "outer_count_multi": 69,
+    "outer_count_multi_resolved": 63,
+    "parse_ok": 2147
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "PHRASE_NAMES_COUNTED_TABLE": 32,
+    "PHRASE_NAMES_OTHER_NOUN": 7
+   }
+  },
+  "casefold|Spider train_others": {
+   "counts": {
+    "clean": 305,
+    "core": 0,
+    "coverage_ok": 305,
+    "has_count": 408,
+    "n": 1659,
+    "outer_count": 171,
+    "outer_count_multi": 153,
+    "outer_count_multi_resolved": 49,
+    "parse_ok": 1659
+   },
+   "errors": {},
+   "unit_phrase_in_core": {}
+  },
+  "casefold|Spider train_spider": {
+   "counts": {
+    "clean": 5506,
+    "core": 121,
+    "core_date_none": 121,
+    "core_distinct": 3,
+    "core_pred_eq": 2,
+    "core_pred_ne": 25,
+    "core_pred_none": 94,
+    "coverage_ok": 5506,
+    "has_count": 2345,
+    "n": 7000,
+    "outer_count": 1022,
+    "outer_count_multi": 329,
+    "outer_count_multi_resolved": 231,
+    "parse_ok": 7000
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "NO_UNIT_PHRASE": 1,
+    "PHRASE_NAMES_COUNTED_TABLE": 97,
+    "PHRASE_NAMES_OTHER_NOUN": 23
+   }
+  },
+  "strict|BIRD dev": {
+   "counts": {
+    "clean": 1399,
+    "core": 40,
+    "core_date_eq": 1,
+    "core_date_ne": 1,
+    "core_date_none": 38,
+    "core_distinct": 35,
+    "core_pred_eq": 2,
+    "core_pred_ne": 15,
+    "core_pred_none": 23,
+    "coverage_ok": 1408,
+    "has_count": 491,
+    "n": 1534,
+    "outer_count": 62,
+    "outer_count_multi": 56,
+    "outer_count_multi_resolved": 48,
+    "parse_ok": 1525
+   },
+   "errors": {
+    "AssertionError": 9
+   },
+   "unit_phrase_in_core": {
+    "NO_UNIT_PHRASE": 1,
+    "PHRASE_NAMES_COUNTED_TABLE": 19,
+    "PHRASE_NAMES_OTHER_NOUN": 20
+   }
+  },
+  "strict|BIRD train": {
+   "counts": {
+    "clean": 8394,
+    "core": 197,
+    "core_date_ne": 3,
+    "core_date_none": 194,
+    "core_distinct": 76,
+    "core_pred_eq": 35,
+    "core_pred_ne": 78,
+    "core_pred_none": 84,
+    "coverage_ok": 8394,
+    "has_count": 3232,
+    "n": 9428,
+    "outer_count": 500,
+    "outer_count_multi": 387,
+    "outer_count_multi_resolved": 247,
+    "parse_ok": 9428
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "NO_UNIT_PHRASE": 6,
+    "PHRASE_NAMES_COUNTED_TABLE": 91,
+    "PHRASE_NAMES_OTHER_NOUN": 100
+   }
+  },
+  "strict|Spider dev": {
+   "counts": {
+    "clean": 821,
+    "core": 13,
+    "core_date_none": 13,
+    "core_distinct": 0,
+    "core_pred_ne": 5,
+    "core_pred_none": 8,
+    "coverage_ok": 821,
+    "has_count": 412,
+    "n": 1034,
+    "outer_count": 196,
+    "outer_count_multi": 69,
+    "outer_count_multi_resolved": 25,
+    "parse_ok": 1034
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "PHRASE_NAMES_COUNTED_TABLE": 13
+   }
+  },
+  "strict|Spider test": {
+   "counts": {
+    "clean": 1741,
+    "core": 21,
+    "core_date_none": 21,
+    "core_distinct": 4,
+    "core_pred_ne": 2,
+    "core_pred_none": 19,
+    "coverage_ok": 1741,
+    "has_count": 750,
+    "n": 2147,
+    "outer_count": 280,
+    "outer_count_multi": 69,
+    "outer_count_multi_resolved": 43,
+    "parse_ok": 2147
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "PHRASE_NAMES_COUNTED_TABLE": 19,
+    "PHRASE_NAMES_OTHER_NOUN": 2
+   }
+  },
+  "strict|Spider train_others": {
+   "counts": {
+    "clean": 305,
+    "core": 0,
+    "coverage_ok": 305,
+    "has_count": 408,
+    "n": 1659,
+    "outer_count": 171,
+    "outer_count_multi": 153,
+    "outer_count_multi_resolved": 0,
+    "parse_ok": 1659
+   },
+   "errors": {},
+   "unit_phrase_in_core": {}
+  },
+  "strict|Spider train_spider": {
+   "counts": {
+    "clean": 5506,
+    "core": 60,
+    "core_date_none": 60,
+    "core_distinct": 1,
+    "core_pred_ne": 10,
+    "core_pred_none": 50,
+    "coverage_ok": 5506,
+    "has_count": 2345,
+    "n": 7000,
+    "outer_count": 1022,
+    "outer_count_multi": 329,
+    "outer_count_multi_resolved": 134,
+    "parse_ok": 7000
+   },
+   "errors": {},
+   "unit_phrase_in_core": {
+    "PHRASE_NAMES_COUNTED_TABLE": 50,
+    "PHRASE_NAMES_OTHER_NOUN": 10
+   }
+  }
+ },
+ "core_crosstab": {
+  "pred != counted|NO_UNIT_PHRASE": 2,
+  "pred != counted|PHRASE_NAMES_COUNTED_TABLE": 71,
+  "pred != counted|PHRASE_NAMES_OTHER_NOUN": 37,
+  "pred == counted|NO_UNIT_PHRASE": 1,
+  "pred == counted|PHRASE_NAMES_COUNTED_TABLE": 10,
+  "pred == counted|PHRASE_NAMES_OTHER_NOUN": 26,
+  "pred none|NO_UNIT_PHRASE": 4,
+  "pred none|PHRASE_NAMES_COUNTED_TABLE": 111,
+  "pred none|PHRASE_NAMES_OTHER_NOUN": 69
+ }
+}

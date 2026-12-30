@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this diagnostic resource, please cite it as below."
+title: "What Counts as One? A Diagnostic Resource for Verifying Counting Queries"
+version: "1.0.0"
+date-released: "2026-12-26"
+license: "CC-BY-4.0 AND Apache-2.0"
+repository-code: "https://github.com/sobhanebr/what-counts-as-one"
+keywords:
+  - text-to-SQL
+  - agentic information access
+  - counting units
+  - evaluation resources
+  - semantic verification
+abstract: "A diagnostic resource holding candidate SQL fixed while varying counting-unit information across 48 authored tasks, 528 candidate queries, five local verifiers, 34 BIRD/Spider stress-test pairs, executable witnesses, and an AST grain extractor."
+authors:
+  - family-names: "Ebrahimi Azar"
+    given-names: "Sobhan"
+    affiliation: "University of Nevada, Las Vegas"
+  - family-names: "Devkota"
+    given-names: "Yash"
+    affiliation: "University of Nevada, Las Vegas"
+  - family-names: "Aryal"
+    given-names: "Samyam"
+    affiliation: "University of Nevada, Las Vegas"
+  - family-names: "Larni"
+    given-names: "Mohsen"
+    affiliation: "University of Nevada, Las Vegas"
+  - family-names: "Taghva"
+    given-names: "Kazem"
+    affiliation: "University of Nevada, Las Vegas"
+preferred-citation:
+  type: conference-paper
+  title: "What Counts as One? A Diagnostic Resource for Verifying Counting Queries"
+  authors:
+    - family-names: "Ebrahimi Azar"
+      given-names: "Sobhan"
+    - family-names: "Devkota"
+      given-names: "Yash"
+    - family-names: "Aryal"
+      given-names: "Samyam"
+    - family-names: "Larni"
+      given-names: "Mohsen"
+    - family-names: "Taghva"
+      given-names: "Kazem"
+  collection-title: "Proceedings of the 50th International ACM SIGIR Conference on Research and Development in Information Retrieval (SIGIR '27)"
+  year: 2027

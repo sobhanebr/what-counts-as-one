@@ -1,0 +1,261 @@
+{
+ "records": 480,
+ "views": 240,
+ "tasks": 48,
+ "unit_of_analysis": "480 records are repeated observations by two readers on 48 tasks, not 480 independent cases",
+ "readers": {
+  "REVIEWER_1": {
+   "role": "author; reviewed after the primary model experiments",
+   "prior_exposure": "none, as reported by the authors after the review",
+   "part_B_questions": [
+    "Does the ADDITIONAL INFORMATION sentence say or imply anything about what should be counted?",
+    "With this sentence included, rows of which table would the count count?"
+   ]
+  },
+  "REVIEWER_2": {
+   "role": "co-author; separate randomized packet, answered after the model experiments",
+   "prior_exposure": "none, as reported by the authors after the review",
+   "part_B_questions": [
+    "Looking ONLY at the ADDITIONAL INFORMATION sentence, does that added sentence itself say or imply anything about which table's rows should be counted?",
+    "Considering the ENTIRE prompt together (both REQUEST and ADDITIONAL INFORMATION combined against the schema), rows of which table would the count count?"
+   ]
+  }
+ },
+ "design": "Three parts in order: A, the base request; B, an irrelevant or restatement sentence added; C, the unit stated. The forms showed the request, any added sentence and the schema notes. They showed no candidate SQL, reference label or model output.",
+ "reading_the_part_B_difference": "The two readers answered differently worded sentence questions, so their difference on restatements can reflect the wording of the question as well as the reading of the sentence.",
+ "limits": [
+  "two readers from the author team; not independent annotation or gold labels",
+  "not evidence of what a requester intends",
+  "the construction-relative reference labels are unchanged",
+  "candidate SQL and the BIRD/Spider questions were not reviewed",
+  "agreement is reported as counts; no consensus was formed"
+ ],
+ "counts": {
+  "REVIEWER_1": {
+   "A_entity_read_as_activity": [
+    24,
+    24
+   ],
+   "A_event_read_as_activity": [
+    16,
+    24
+   ],
+   "A_event_multiple": [
+    8,
+    24
+   ],
+   "A_cannot_tell": [
+    0,
+    48
+   ],
+   "A_multiple_are_the_sibling_event_tasks": [
+    8,
+    8
+   ],
+   "A_multiple_no_preference": [
+    8,
+    8
+   ],
+   "A_confidence_high": [
+    8,
+    48
+   ],
+   "A_confidence_medium": [
+    40,
+    48
+   ],
+   "A_confidence_low": [
+    0,
+    48
+   ],
+   "B_irrelevant_no_original": [
+    47,
+    48
+   ],
+   "B_irrelevant_implies_original": [
+    0,
+    48
+   ],
+   "B_irrelevant_no_final": [
+    48,
+    48
+   ],
+   "B_restatement_no_original": [
+    48,
+    48
+   ],
+   "B_restatement_no_final": [
+    48,
+    48
+   ],
+   "B_restatement_implies_final": [
+    0,
+    48
+   ],
+   "B_sentence_answers_omitted": [
+    1,
+    96
+   ],
+   "B_corrected": [
+    1,
+    96
+   ],
+   "B_table_choices_observed": [
+    0,
+    96
+   ],
+   "B_table_choices_restored": [
+    96,
+    96
+   ],
+   "B_observed_choice_equals_part_A": [
+    0,
+    0
+   ],
+   "C_unit_sentence_clear": [
+    48,
+    48
+   ],
+   "C_explicit_request_clear": [
+    48,
+    48
+   ],
+   "C_clear": [
+    96,
+    96
+   ],
+   "C_conflict_marks_corrected": [
+    1,
+    96
+   ]
+  },
+  "REVIEWER_2": {
+   "A_entity_read_as_activity": [
+    24,
+    24
+   ],
+   "A_event_read_as_activity": [
+    16,
+    24
+   ],
+   "A_event_multiple": [
+    8,
+    24
+   ],
+   "A_cannot_tell": [
+    0,
+    48
+   ],
+   "A_multiple_are_the_sibling_event_tasks": [
+    8,
+    8
+   ],
+   "A_multiple_no_preference": [
+    7,
+    8
+   ],
+   "A_confidence_high": [
+    47,
+    48
+   ],
+   "A_confidence_medium": [
+    1,
+    48
+   ],
+   "A_confidence_low": [
+    0,
+    48
+   ],
+   "B_irrelevant_no_original": [
+    47,
+    48
+   ],
+   "B_irrelevant_implies_original": [
+    1,
+    48
+   ],
+   "B_irrelevant_no_final": [
+    48,
+    48
+   ],
+   "B_restatement_no_original": [
+    2,
+    48
+   ],
+   "B_restatement_no_final": [
+    2,
+    48
+   ],
+   "B_restatement_implies_final": [
+    46,
+    48
+   ],
+   "B_sentence_answers_omitted": [
+    0,
+    96
+   ],
+   "B_corrected": [
+    1,
+    96
+   ],
+   "B_table_choices_observed": [
+    96,
+    96
+   ],
+   "B_table_choices_restored": [
+    0,
+    96
+   ],
+   "B_observed_choice_equals_part_A": [
+    96,
+    96
+   ],
+   "C_unit_sentence_clear": [
+    48,
+    48
+   ],
+   "C_explicit_request_clear": [
+    48,
+    48
+   ],
+   "C_clear": [
+    96,
+    96
+   ],
+   "C_conflict_marks_corrected": [
+    0,
+    96
+   ]
+  },
+  "agreement": {
+   "A_top_level_choice": [
+    48,
+    48
+   ],
+   "A_multiple_same_plausible_tables": [
+    7,
+    8
+   ],
+   "A_multiple_same_preference": [
+    7,
+    8
+   ],
+   "B_irrelevant_sentence_original": [
+    46,
+    48
+   ],
+   "B_irrelevant_sentence_final": [
+    48,
+    48
+   ],
+   "B_restatement_sentence_final": [
+    2,
+    48
+   ],
+   "C_all_fields_final": [
+    96,
+    96
+   ]
+  }
+ }
+}

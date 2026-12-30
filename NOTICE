@@ -1,0 +1,9 @@
+Built with Llama.
+
+Llama 3.3 is licensed under the Llama 3.3 Community License, Copyright © Meta Platforms, Inc. All Rights Reserved.
+
+Llama judgments in this resource were generated with meta-llama/Llama-3.3-70B-Instruct, revision 6f6073b423013f6a7d4d9f39144961bfbfbc386b. No model weights are distributed in this package.
+
+The source agreement is retained as LICENSE.Llama-3.3. Its text was retrieved from Meta's official llama-models repository on 2026-11-10 at https://raw.githubusercontent.com/meta-llama/llama-models/main/models/llama3_3/LICENSE . Its SHA-256 is fb58d9a630ccc1dc0d08f8c00232de56bc73309020f59c8181d0c12ef28d9f8c.
+
+BIRD and Spider dataset excerpts and adaptations retain their source attribution and terms. See LICENSE.md for source identities, modifications and the separate terms for first-party code and fictional panel content.

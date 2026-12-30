@@ -1,0 +1,53 @@
+{
+ "corrections": [
+  {
+   "reviewer_id": "REVIEWER_1",
+   "part": "B",
+   "task_id": "T04",
+   "condition_id": "IRRELEVANT_CONTEXT",
+   "field": "says_unit",
+   "original_value": null,
+   "final_value": "no",
+   "source": "reviewer_confirmed_correction",
+   "reason": "item missing from the export; answer confirmed directly by the reviewer after part C"
+  },
+  {
+   "reviewer_id": "REVIEWER_1",
+   "part": "C",
+   "task_id": "T35",
+   "condition_id": "EXPLICIT_REQUEST",
+   "field": "conflict",
+   "original_value": "yes",
+   "final_value": "no",
+   "source": "reviewer_confirmed_correction",
+   "reason": "mark reported as a mistake by the reviewer"
+  },
+  {
+   "reviewer_id": "REVIEWER_2",
+   "part": "B",
+   "task_id": "T27",
+   "condition_id": "IRRELEVANT_CONTEXT",
+   "field": "says_unit",
+   "original_value": "implies",
+   "final_value": "no",
+   "source": "reviewer_clarification_relayed_by_PI",
+   "timing": "after_completion_of_parts_A_B_C",
+   "reason": "The reviewer reconsidered the association with a repair outcome and said the sentence gives no information about the counted unit."
+  }
+ ],
+ "restored_table_choices": {
+  "reviewer_id": "REVIEWER_1",
+  "part": "B",
+  "records": 96,
+  "field": "table_choice",
+  "source": "restored_from_part_A",
+  "reason": "After submitting part B, the reviewer explained that the table question had been read as asking what the added sentence itself contributed, and authorized restoring each table choice from the same task's part A answer. table_choice on part B is therefore derived (restored_from_part_A), and its agreement with part A holds by construction. table_choice_exported keeps the submitted value. Sentence judgments (says_unit) are the reviewer's own."
+ },
+ "retrospective_interpretation": {
+  "reviewer_id": "REVIEWER_2",
+  "applies_to": "the 46 RESTATEMENT answers of implies (unchanged)",
+  "source": "reviewer_clarification_relayed_by_PI",
+  "limits": "One general explanation given afterwards, not 46 separate rationales. It does not determine the intended unit.",
+  "summary": "The reader took a reference to dates as an indirect cue toward tables with date fields. For T26, both observing_session and dome_booking have night_date, so the reader considered both plausible."
+ }
+}

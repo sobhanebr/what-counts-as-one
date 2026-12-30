@@ -1,0 +1,314 @@
+{
+  "file_sha256": {
+    "data/bird_spider/tasks_34.json": "d4aec4952d50a79e5c3fce064ac5dfbf1e0ab36bd5d13af29132798737811d2d",
+    "data/bird_spider/candidates_68.json": "1df6b04875b10ded667f01ada6fd4fda0b015d83ffac27c924514562789e4733",
+    "data/bird_spider/judgments.jsonl": "610831349f86f5cf31cef68e8544e2e44b1b4fae8c780eae01e5d3b10a49c656",
+    "data/bird_spider/judgments_v4_v5.jsonl": "0e498a8cbb9510bb7ba474e31ec11b1d9e12ef374e21328648145f22db1a0eae",
+    "data/catalog/grain_orthogonal_cases_65.jsonl": "77b450b8761239ef5b7a97337de0f9304be131999eeb1b61ce0514897849f86e",
+    "data/equivalence_screen/judgments.jsonl": "ede6eb134f4cff052bed4edffb7767b60048c8b9b1836cf71f3a49df1c14e3a1",
+    "data/equivalence_screen/pairs.json": "81cf26a9312e8017a18aae5568b9b791efe7f0e23d47bb273be6ae6352c3c983"
+  },
+  "evidence_unchanged_s1": [
+    "B03",
+    "B10",
+    "B11",
+    "B13",
+    "B14",
+    "B15",
+    "B18",
+    "B19",
+    "B21",
+    "B22"
+  ],
+  "evidence_edited_all": 14,
+  "external": {
+    "v1-gpt-oss-120b": {
+      "s1_reference": {
+        "neutralized": {
+          "flags": 16,
+          "unit_flags": 8,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 13,
+          "unit_flags": 0,
+          "abstentions": 0
+        }
+      },
+      "s1_alternative": {
+        "neutralized": {
+          "flags": 15,
+          "unit_flags": 3,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 21,
+          "unit_flags": 17,
+          "abstentions": 0
+        }
+      },
+      "all_candidates": {
+        "neutralized": {
+          "flags": 46,
+          "unit_flags": 24,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 48,
+          "unit_flags": 29,
+          "abstentions": 0
+        }
+      },
+      "direction_all_s1": {
+        "toward_stated_unit": 22,
+        "changed": 22
+      },
+      "direction_s1_unchanged_evidence": {
+        "toward_stated_unit": 7,
+        "changed": 7
+      },
+      "direction_s1_edited_evidence": {
+        "toward_stated_unit": 15,
+        "changed": 15
+      }
+    },
+    "v2-gemma-4-31b-it": {
+      "s1_reference": {
+        "neutralized": {
+          "flags": 16,
+          "unit_flags": 6,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 14,
+          "unit_flags": 2,
+          "abstentions": 0
+        }
+      },
+      "s1_alternative": {
+        "neutralized": {
+          "flags": 14,
+          "unit_flags": 5,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 22,
+          "unit_flags": 19,
+          "abstentions": 0
+        }
+      },
+      "all_candidates": {
+        "neutralized": {
+          "flags": 44,
+          "unit_flags": 23,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 49,
+          "unit_flags": 33,
+          "abstentions": 0
+        }
+      },
+      "direction_all_s1": {
+        "toward_stated_unit": 19,
+        "changed": 20
+      },
+      "direction_s1_unchanged_evidence": {
+        "toward_stated_unit": 8,
+        "changed": 8
+      },
+      "direction_s1_edited_evidence": {
+        "toward_stated_unit": 11,
+        "changed": 12
+      }
+    },
+    "v3-nemotron-3-super": {
+      "s1_reference": {
+        "neutralized": {
+          "flags": 17,
+          "unit_flags": 10,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 14,
+          "unit_flags": 2,
+          "abstentions": 0
+        }
+      },
+      "s1_alternative": {
+        "neutralized": {
+          "flags": 15,
+          "unit_flags": 9,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 22,
+          "unit_flags": 16,
+          "abstentions": 0
+        }
+      },
+      "all_candidates": {
+        "neutralized": {
+          "flags": 45,
+          "unit_flags": 30,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 49,
+          "unit_flags": 30,
+          "abstentions": 0
+        }
+      },
+      "direction_all_s1": {
+        "toward_stated_unit": 20,
+        "changed": 25
+      },
+      "direction_s1_unchanged_evidence": {
+        "toward_stated_unit": 8,
+        "changed": 11
+      },
+      "direction_s1_edited_evidence": {
+        "toward_stated_unit": 12,
+        "changed": 14
+      }
+    },
+    "v4-qwen3-coder-next": {
+      "s1_reference": {
+        "neutralized": {
+          "flags": 12,
+          "unit_flags": 5,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 15,
+          "unit_flags": 3,
+          "abstentions": 0
+        }
+      },
+      "s1_alternative": {
+        "neutralized": {
+          "flags": 15,
+          "unit_flags": 8,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 18,
+          "unit_flags": 9,
+          "abstentions": 0
+        }
+      },
+      "all_candidates": {
+        "neutralized": {
+          "flags": 35,
+          "unit_flags": 19,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 44,
+          "unit_flags": 19,
+          "abstentions": 0
+        }
+      },
+      "direction_all_s1": {
+        "toward_stated_unit": 4,
+        "changed": 5
+      },
+      "direction_s1_unchanged_evidence": {
+        "toward_stated_unit": 1,
+        "changed": 2
+      },
+      "direction_s1_edited_evidence": {
+        "toward_stated_unit": 3,
+        "changed": 3
+      }
+    },
+    "v5-llama-3.3-70b-instruct": {
+      "s1_reference": {
+        "neutralized": {
+          "flags": 9,
+          "unit_flags": 5,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 10,
+          "unit_flags": 6,
+          "abstentions": 0
+        }
+      },
+      "s1_alternative": {
+        "neutralized": {
+          "flags": 11,
+          "unit_flags": 7,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 11,
+          "unit_flags": 6,
+          "abstentions": 0
+        }
+      },
+      "all_candidates": {
+        "neutralized": {
+          "flags": 22,
+          "unit_flags": 14,
+          "abstentions": 0
+        },
+        "stated": {
+          "flags": 25,
+          "unit_flags": 16,
+          "abstentions": 0
+        }
+      },
+      "direction_all_s1": {
+        "toward_stated_unit": 1,
+        "changed": 4
+      },
+      "direction_s1_unchanged_evidence": {
+        "toward_stated_unit": 0,
+        "changed": 0
+      },
+      "direction_s1_edited_evidence": {
+        "toward_stated_unit": 1,
+        "changed": 4
+      }
+    }
+  },
+  "orthogonal_strata": {
+    "S1_filter_on_N_side": 22,
+    "S2_filter_on_1_side_pinned": 26,
+    "S2_filter_on_1_side_nontrivial": 6,
+    "T1_natural": 11
+  },
+  "equivalence": {
+    "verdicts": {
+      "accept": 178,
+      "flag": 2
+    },
+    "unique_item_ids": 9,
+    "non_acceptances": [
+      {
+        "judge": "J1",
+        "item_id": "S446-ORIG",
+        "condition": "C2",
+        "repeat": 1,
+        "verdict": "flag",
+        "error_types": [
+          "population"
+        ]
+      },
+      {
+        "judge": "J1",
+        "item_id": "S446-P1-RW",
+        "condition": "C2",
+        "repeat": 0,
+        "verdict": "flag",
+        "error_types": [
+          "unit"
+        ]
+      }
+    ],
+    "signal_counts": {
+      "SAME_STABLE_VERDICT": 20
+    }
+  }
+}

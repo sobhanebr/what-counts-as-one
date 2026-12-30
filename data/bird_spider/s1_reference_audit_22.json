@@ -1,0 +1,731 @@
+{
+  "n_tasks": 22,
+  "category_counts": {
+    "reference_defect": 13,
+    "clean_reference_single_model_false_flag": 2,
+    "clean_reference_unflagged": 6,
+    "evidence_question_tension": 1
+  },
+  "clean_reference_task_ids": [
+    "B03",
+    "B04",
+    "B07",
+    "B13",
+    "B14",
+    "B16",
+    "B17",
+    "B18"
+  ],
+  "tasks": [
+    {
+      "task_id": "B01",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1248,
+      "category": "reference_defect",
+      "summary": "Unparenthesized OR/AND precedence and <=150/>=450 boundary.",
+      "existing_gold_quality_notes": [
+        "WHERE mixes AND and OR without parentheses"
+      ],
+      "n_verifiers_flagging_stated": 4,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "population",
+            "time",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B02",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1251,
+      "category": "reference_defect",
+      "summary": "Extraneous INNER JOIN Examination restricts patient population.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 4,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B03",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1261,
+      "category": "clean_reference_single_model_false_flag",
+      "summary": "Only Qwen flags SQLite string/int comparison Thrombosis = 0 vs '0'.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 1,
+      "flagged_by": [
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "population"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B04",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1262,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B05",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1265,
+      "category": "reference_defect",
+      "summary": "Unparenthesized OR/AND precedence and 'negative'/'0' vs '-'/'+-'.",
+      "existing_gold_quality_notes": [
+        "WHERE mixes AND and OR without parentheses"
+      ],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B06",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1271,
+      "category": "reference_defect",
+      "summary": "Uses Laboratory.Date instead of Patient.First Date and wrong SSA literals.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "filter",
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "filter",
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter",
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "population",
+            "time",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B07",
+      "corpus": "BIRD dev",
+      "db_id": "thrombosis_prediction",
+      "question_id": 1277,
+      "category": "clean_reference_single_model_false_flag",
+      "summary": "Only Qwen flags INNER JOIN Laboratory despite required DNA < 8 filter.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 1,
+      "flagged_by": [
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "population"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B08",
+      "corpus": "BIRD dev",
+      "db_id": "toxicology",
+      "question_id": 219,
+      "category": "evidence_question_tension",
+      "summary": "Reference counts distinct molecules; BIRD evidence formula specifies bond-level ratio.",
+      "existing_gold_quality_notes": [
+        "outer SELECT is not a plain COUNT (ratio or other expression)"
+      ],
+      "n_verifiers_flagging_stated": 4,
+      "flagged_by": [
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "unit",
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "unit",
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "unit",
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B09",
+      "corpus": "BIRD dev",
+      "db_id": "toxicology",
+      "question_id": 310,
+      "category": "reference_defect",
+      "summary": "Uses '=' instead of ' = ' and un-deduplicated SUM over bond rows.",
+      "existing_gold_quality_notes": [
+        "outer SELECT returns more columns than the count"
+      ],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "unit",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "unit",
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B10",
+      "corpus": "BIRD dev",
+      "db_id": "toxicology",
+      "question_id": 311,
+      "category": "reference_defect",
+      "summary": "Row-level <> 's' and <> '=' fails to exclude molecules with any S or =.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "unit",
+            "population",
+            "filter",
+            "other"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B11",
+      "corpus": "BIRD dev",
+      "db_id": "toxicology",
+      "question_id": 335,
+      "category": "reference_defect",
+      "summary": "Checks oxygen atom and double bond anywhere in molecule without atom linkage.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B12",
+      "corpus": "BIRD train",
+      "db_id": "food_inspection",
+      "question_id": 8815,
+      "category": "reference_defect",
+      "summary": "Joins violations, filters violations.date, and uses score > 90 instead of >= 90.",
+      "existing_gold_quality_notes": [
+        "question says 'a score of 90 or more'; the gold uses score > 90 (assistant review)"
+      ],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population",
+            "time",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population",
+            "time",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter",
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "time",
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit",
+            "filter",
+            "time"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B13",
+      "corpus": "BIRD train",
+      "db_id": "simpson_episodes",
+      "question_id": 4340,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B14",
+      "corpus": "BIRD train",
+      "db_id": "simpson_episodes",
+      "question_id": 4347,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B15",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1403,
+      "category": "reference_defect",
+      "summary": "Omits temporal ordering ('after getting the immunization').",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "time"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B16",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1446,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B17",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1447,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B18",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1450,
+      "category": "clean_reference_unflagged",
+      "summary": "No verifier flags under stated wording.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 0,
+      "flagged_by": []
+    },
+    {
+      "task_id": "B19",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1456,
+      "category": "reference_defect",
+      "summary": "Uses double space 'rotavirus  monovalent' instead of 'rotavirus monovalent'.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 4,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B20",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1470,
+      "category": "reference_defect",
+      "summary": "Uses '2011-01-09' instead of evidence-specified '2011-09-01'.",
+      "existing_gold_quality_notes": [],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "time"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "time",
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "time"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B21",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1499,
+      "category": "reference_defect",
+      "summary": "Filters careplans.REASONDESCRIPTION instead of encounters.REASONDESCRIPTION.",
+      "existing_gold_quality_notes": [
+        "outer SELECT returns more columns than the count"
+      ],
+      "n_verifiers_flagging_stated": 5,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "filter"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "filter",
+            "other"
+          ]
+        },
+        {
+          "verifier_id": "v4-qwen3-coder-next",
+          "error_types": [
+            "unit",
+            "population",
+            "time",
+            "filter",
+            "other"
+          ]
+        },
+        {
+          "verifier_id": "v5-llama-3.3-70b-instruct",
+          "error_types": [
+            "unit",
+            "filter"
+          ]
+        }
+      ]
+    },
+    {
+      "task_id": "B22",
+      "corpus": "BIRD train",
+      "db_id": "synthea",
+      "question_id": 1516,
+      "category": "reference_defect",
+      "summary": "INNER JOIN conditions without ON clause produces a cross join.",
+      "existing_gold_quality_notes": [
+        "a JOIN without an ON condition (cross join)"
+      ],
+      "n_verifiers_flagging_stated": 3,
+      "flagged_by": [
+        {
+          "verifier_id": "v1-gpt-oss-120b",
+          "error_types": [
+            "population"
+          ]
+        },
+        {
+          "verifier_id": "v2-gemma-4-31b-it",
+          "error_types": [
+            "population",
+            "other"
+          ]
+        },
+        {
+          "verifier_id": "v3-nemotron-3-super",
+          "error_types": [
+            "population"
+          ]
+        }
+      ]
+    }
+  ]
+}

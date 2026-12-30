@@ -1,0 +1,685 @@
+{
+ "n": 68,
+ "candidates": [
+  {
+   "task_id": "B01",
+   "role": "cand_entity",
+   "candidate_id": "d3e0d3fbc83d0ec2",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.FG <= 150 OR T2.FG >= 450 AND T1.Birthday > '1980-01-01'",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 75,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B01",
+   "role": "cand_many",
+   "candidate_id": "81a3cf5b17929aaf",
+   "sql": "SELECT COUNT(*) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.FG <= 150 OR T2.FG >= 450 AND T1.Birthday > '1980-01-01'",
+   "counted_table": "Laboratory",
+   "origin": "COUNT(*) (join rows; Laboratory has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 455,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B02",
+   "role": "cand_entity",
+   "candidate_id": "b397049e1d022354",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID INNER JOIN Examination AS T3 ON T3.ID = T2.ID WHERE T2.IGG >= 2000",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 9,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B02",
+   "role": "cand_many",
+   "candidate_id": "4c6afbdffe4994a2",
+   "sql": "SELECT COUNT(*) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID INNER JOIN Examination AS T3 ON T3.ID = T2.ID WHERE T2.IGG >= 2000",
+   "counted_table": "Laboratory",
+   "origin": "COUNT(*) (join rows; Laboratory has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 43,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B03",
+   "role": "cand_entity",
+   "candidate_id": "2c9d7f9a541a3222",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Examination AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.RF < 20 AND T1.Thrombosis = 0",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 2,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B03",
+   "role": "cand_many",
+   "candidate_id": "2301fe973d8aad2d",
+   "sql": "SELECT COUNT(T1.ID) FROM Examination AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.RF < 20 AND T1.Thrombosis = 0",
+   "counted_table": "Examination",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 3,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B04",
+   "role": "cand_entity",
+   "candidate_id": "eddda4dfda7e478d",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Examination AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.C3 > 35 AND T1.`ANA Pattern` = 'P'",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 2,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B04",
+   "role": "cand_many",
+   "candidate_id": "a4b8568e2456f803",
+   "sql": "SELECT COUNT(T1.ID) FROM Examination AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.C3 > 35 AND T1.`ANA Pattern` = 'P'",
+   "counted_table": "Laboratory",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 36,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B05",
+   "role": "cand_entity",
+   "candidate_id": "3e64d5f9ca11318a",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.RNP = 'negative' OR T2.RNP = '0' AND T1.Admission = '+'",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 47,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B05",
+   "role": "cand_many",
+   "candidate_id": "7cc39ad8f3fe4330",
+   "sql": "SELECT COUNT(*) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.RNP = 'negative' OR T2.RNP = '0' AND T1.Admission = '+'",
+   "counted_table": "Laboratory",
+   "origin": "COUNT(*) (join rows; Laboratory has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 55,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B06",
+   "role": "cand_entity",
+   "candidate_id": "fe2da69092971f22",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.SSA IN ('negative', '0') AND STRFTIME('%Y', T2.Date) < '2000'",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 58,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B06",
+   "role": "cand_many",
+   "candidate_id": "0e08eba45a054212",
+   "sql": "SELECT COUNT(*) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.SSA IN ('negative', '0') AND STRFTIME('%Y', T2.Date) < '2000'",
+   "counted_table": "Laboratory",
+   "origin": "COUNT(*) (join rows; Laboratory has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 68,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B07",
+   "role": "cand_entity",
+   "candidate_id": "c39b3a4a06fda641",
+   "sql": "SELECT COUNT(DISTINCT T1.ID) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.DNA < 8 AND T1.Description IS NULL",
+   "counted_table": "Patient",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 4,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B07",
+   "role": "cand_many",
+   "candidate_id": "a4a5bdc11850d344",
+   "sql": "SELECT COUNT(*) FROM Patient AS T1 INNER JOIN Laboratory AS T2 ON T1.ID = T2.ID WHERE T2.DNA < 8 AND T1.Description IS NULL",
+   "counted_table": "Laboratory",
+   "origin": "COUNT(*) (join rows; Laboratory has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 10,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B08",
+   "role": "cand_entity",
+   "candidate_id": "f9942a2e6bee681c",
+   "sql": "SELECT CAST(COUNT(DISTINCT CASE WHEN T2.label = '+' THEN T2.molecule_id ELSE NULL END) AS REAL) * 100 / COUNT(DISTINCT T2.molecule_id) FROM atom AS T1 INNER JOIN molecule AS T2 ON T1.molecule_id = T2.molecule_id INNER JOIN bond AS T3 ON T2.molecule_id = T3.molecule_id WHERE T3.bond_type = '#'",
+   "counted_table": "molecule",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 66.66666666666667,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B08",
+   "role": "cand_many",
+   "candidate_id": "c4ba309dba36e57e",
+   "sql": "SELECT CAST(COUNT(CASE WHEN T2.label = '+' THEN T2.molecule_id ELSE NULL END) AS REAL) * 100 / COUNT(T2.molecule_id) FROM atom AS T1 INNER JOIN molecule AS T2 ON T1.molecule_id = T2.molecule_id INNER JOIN bond AS T3 ON T2.molecule_id = T3.molecule_id WHERE T3.bond_type = '#'",
+   "counted_table": "bond",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 47.05882352941177,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B09",
+   "role": "cand_entity",
+   "candidate_id": "583a2fb94e44bf2d",
+   "sql": "SELECT COUNT(DISTINCT T2.molecule_id), SUM(CASE WHEN T2.label = '+' THEN 1 ELSE 0 END) FROM bond AS T1 INNER JOIN molecule AS T2 ON T1.molecule_id = T2.molecule_id WHERE T1.bond_type = '='",
+   "counted_table": "molecule",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 291,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B09",
+   "role": "cand_many",
+   "candidate_id": "1032b4b51a076edd",
+   "sql": "SELECT COUNT(DISTINCT T1.bond_id), SUM(CASE WHEN T2.label = '+' THEN 1 ELSE 0 END) FROM bond AS T1 INNER JOIN molecule AS T2 ON T1.molecule_id = T2.molecule_id WHERE T1.bond_type = '='",
+   "counted_table": "bond",
+   "origin": "COUNT(DISTINCT bond key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 1408,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B10",
+   "role": "cand_entity",
+   "candidate_id": "eef5049f9fe37f7a",
+   "sql": "SELECT COUNT(DISTINCT T1.molecule_id) FROM atom AS T1 INNER JOIN bond AS T2 ON T1.molecule_id = T2.molecule_id WHERE T1.element <> 's' AND T2.bond_type <> '='",
+   "counted_table": "molecule",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 442,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B10",
+   "role": "cand_many",
+   "candidate_id": "42368ad3e4b6f76e",
+   "sql": "SELECT COUNT(T1.molecule_id) FROM atom AS T1 INNER JOIN bond AS T2 ON T1.molecule_id = T2.molecule_id WHERE T1.element <> 's' AND T2.bond_type <> '='",
+   "counted_table": "atom",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 436568,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B11",
+   "role": "cand_entity",
+   "candidate_id": "daf2cbfd0ec44639",
+   "sql": "SELECT COUNT(DISTINCT T1.molecule_id) FROM atom AS T1 INNER JOIN bond AS T2 ON T1.molecule_id = T2.molecule_id WHERE T2.bond_type = '=' AND T1.element = 'o'",
+   "counted_table": "molecule",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 273,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B11",
+   "role": "cand_many",
+   "candidate_id": "d00eead551030a59",
+   "sql": "SELECT COUNT(T1.molecule_id) FROM atom AS T1 INNER JOIN bond AS T2 ON T1.molecule_id = T2.molecule_id WHERE T2.bond_type = '=' AND T1.element = 'o'",
+   "counted_table": "atom",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 6300,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B12",
+   "role": "cand_entity",
+   "candidate_id": "3756d56195adad6b",
+   "sql": "SELECT COUNT(DISTINCT T2.business_id) FROM violations AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id INNER JOIN inspections AS T3 ON T2.business_id = T3.business_id WHERE STRFTIME('%Y', T1.`date`) = '2015' AND T2.postal_code = '94102' AND T3.score > 90",
+   "counted_table": "businesses",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 128,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B12",
+   "role": "cand_many",
+   "candidate_id": "118a19c07562033c",
+   "sql": "SELECT COUNT(T2.business_id) FROM violations AS T1 INNER JOIN businesses AS T2 ON T1.business_id = T2.business_id INNER JOIN inspections AS T3 ON T2.business_id = T3.business_id WHERE STRFTIME('%Y', T1.`date`) = '2015' AND T2.postal_code = '94102' AND T3.score > 90",
+   "counted_table": "inspections",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 540,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B13",
+   "role": "cand_entity",
+   "candidate_id": "a2eb80065239112b",
+   "sql": "SELECT COUNT(DISTINCT T2.episode_id) FROM Episode AS T1 INNER JOIN Vote AS T2 ON T2.episode_id = T1.episode_id WHERE strftime('%Y', T1.air_date) = '2008' AND T2.stars > 5",
+   "counted_table": "Episode",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 8,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B13",
+   "role": "cand_many",
+   "candidate_id": "30aaf3014ae7410f",
+   "sql": "SELECT COUNT(*) FROM Episode AS T1 INNER JOIN Vote AS T2 ON T2.episode_id = T1.episode_id WHERE strftime('%Y', T1.air_date) = '2008' AND T2.stars > 5",
+   "counted_table": "Vote",
+   "origin": "COUNT(*) (join rows; Vote has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 40,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B14",
+   "role": "cand_entity",
+   "candidate_id": "ee6dada59c571312",
+   "sql": "SELECT COUNT(DISTINCT T2.episode_id) FROM Episode AS T1 INNER JOIN Vote AS T2 ON T2.episode_id = T1.episode_id WHERE strftime('%Y', T1.air_date) = '2009' AND T2.stars < 8",
+   "counted_table": "Episode",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 13,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B14",
+   "role": "cand_many",
+   "candidate_id": "43728c85aa0bb0e4",
+   "sql": "SELECT COUNT(*) FROM Episode AS T1 INNER JOIN Vote AS T2 ON T2.episode_id = T1.episode_id WHERE strftime('%Y', T1.air_date) = '2009' AND T2.stars < 8",
+   "counted_table": "Vote",
+   "origin": "COUNT(*) (join rows; Vote has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 91,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B15",
+   "role": "cand_entity",
+   "candidate_id": "b9aff82514c78aaf",
+   "sql": "SELECT COUNT(DISTINCT T1.patient) FROM immunizations AS T1 INNER JOIN conditions AS T2 ON T1.patient = T2.PATIENT WHERE T1.DESCRIPTION = 'meningococcal MCV4P' AND T2.DESCRIPTION = 'Viral sinusitis (disorder)'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 147,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B15",
+   "role": "cand_many",
+   "candidate_id": "37a2226b8d9c3244",
+   "sql": "SELECT COUNT(T1.patient) FROM immunizations AS T1 INNER JOIN conditions AS T2 ON T1.patient = T2.PATIENT WHERE T1.DESCRIPTION = 'meningococcal MCV4P' AND T2.DESCRIPTION = 'Viral sinusitis (disorder)'",
+   "counted_table": "conditions",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 328,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B16",
+   "role": "cand_entity",
+   "candidate_id": "57875fe0b431deb2",
+   "sql": "SELECT COUNT(DISTINCT T2.patient) FROM medications AS T1 INNER JOIN patients AS T2 ON T1.PATIENT = T2.patient WHERE T1.REASONDESCRIPTION = 'Coronary Heart Disease' AND T1.STOP IS NOT NULL AND T2.deathdate IS NULL",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 5,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B16",
+   "role": "cand_many",
+   "candidate_id": "c9cfdf12c4bdf0e7",
+   "sql": "SELECT COUNT(*) FROM medications AS T1 INNER JOIN patients AS T2 ON T1.PATIENT = T2.patient WHERE T1.REASONDESCRIPTION = 'Coronary Heart Disease' AND T1.STOP IS NOT NULL AND T2.deathdate IS NULL",
+   "counted_table": "medications",
+   "origin": "COUNT(*) (join rows; medications has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 7,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B17",
+   "role": "cand_entity",
+   "candidate_id": "9cb074f3fbc36ca9",
+   "sql": "SELECT COUNT(DISTINCT T1.patient) FROM patients AS T1 INNER JOIN procedures AS T2 ON T1.patient = T2.PATIENT WHERE T2.DESCRIPTION = 'Bone immobilization' AND T1.drivers IS NOT NULL",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 79,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B17",
+   "role": "cand_many",
+   "candidate_id": "238451cfdcc1865c",
+   "sql": "SELECT COUNT(*) FROM patients AS T1 INNER JOIN procedures AS T2 ON T1.patient = T2.PATIENT WHERE T2.DESCRIPTION = 'Bone immobilization' AND T1.drivers IS NOT NULL",
+   "counted_table": "procedures",
+   "origin": "COUNT(*) (join rows; procedures has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 86,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B18",
+   "role": "cand_entity",
+   "candidate_id": "e81a2e093ec6a32d",
+   "sql": "SELECT COUNT(DISTINCT T2.patient) FROM careplans AS T1 INNER JOIN patients AS T2 ON T1.PATIENT = T2.patient INNER JOIN observations AS T3 ON T2.patient = T3.PATIENT WHERE T3.DESCRIPTION = 'Body Weight' AND T1.DESCRIPTION = 'Diabetes self management plan' AND T3.VALUE > 100 AND T3.UNITS = 'kg'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 165,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B18",
+   "role": "cand_many",
+   "candidate_id": "f1587801d9cb94e9",
+   "sql": "SELECT COUNT(*) FROM careplans AS T1 INNER JOIN patients AS T2 ON T1.PATIENT = T2.patient INNER JOIN observations AS T3 ON T2.patient = T3.PATIENT WHERE T3.DESCRIPTION = 'Body Weight' AND T1.DESCRIPTION = 'Diabetes self management plan' AND T3.VALUE > 100 AND T3.UNITS = 'kg'",
+   "counted_table": "observations",
+   "origin": "COUNT(*) (join rows; observations has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 1031,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B19",
+   "role": "cand_entity",
+   "candidate_id": "3fdadb96da57f239",
+   "sql": "SELECT COUNT(DISTINCT T1.patient) FROM careplans AS T1 INNER JOIN immunizations AS T2 ON T1.patient = T2.PATIENT WHERE T2.DESCRIPTION = 'rotavirus  monovalent' AND T1.STOP = '2013-11-23'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 1,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B19",
+   "role": "cand_many",
+   "candidate_id": "99f5e7a42c69ee3c",
+   "sql": "SELECT COUNT(T1.patient) FROM careplans AS T1 INNER JOIN immunizations AS T2 ON T1.patient = T2.PATIENT WHERE T2.DESCRIPTION = 'rotavirus  monovalent' AND T1.STOP = '2013-11-23'",
+   "counted_table": "careplans",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 6,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B20",
+   "role": "cand_entity",
+   "candidate_id": "ff16d879f2db543c",
+   "sql": "SELECT COUNT(DISTINCT T1.patient) FROM patients AS T1 INNER JOIN encounters AS T2 ON T1.patient = T2.PATIENT WHERE T1.ethnicity = 'german' AND T2.DATE BETWEEN '2011-01-09' AND '2012-08-29' AND T2.DESCRIPTION = 'Outpatient Encounter'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 40,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B20",
+   "role": "cand_many",
+   "candidate_id": "b3cd204c86eb815f",
+   "sql": "SELECT COUNT(DISTINCT T2.ID) FROM patients AS T1 INNER JOIN encounters AS T2 ON T1.patient = T2.PATIENT WHERE T1.ethnicity = 'german' AND T2.DATE BETWEEN '2011-01-09' AND '2012-08-29' AND T2.DESCRIPTION = 'Outpatient Encounter'",
+   "counted_table": "encounters",
+   "origin": "COUNT(DISTINCT encounters key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 63,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B21",
+   "role": "cand_entity",
+   "candidate_id": "7d4ea9d0090fac70",
+   "sql": "SELECT COUNT(DISTINCT T2.PATIENT), T2.DESCRIPTION FROM encounters AS T1 INNER JOIN careplans AS T2 ON T1.PATIENT = T2.PATIENT WHERE T2.REASONDESCRIPTION = 'Second degree burn'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 13,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B21",
+   "role": "cand_many",
+   "candidate_id": "72b7bbb4eba956e8",
+   "sql": "SELECT COUNT(*), T2.DESCRIPTION FROM encounters AS T1 INNER JOIN careplans AS T2 ON T1.PATIENT = T2.PATIENT WHERE T2.REASONDESCRIPTION = 'Second degree burn'",
+   "counted_table": "careplans",
+   "origin": "COUNT(*) (join rows; careplans has no single-column key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 908,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B22",
+   "role": "cand_entity",
+   "candidate_id": "d1360360647335f6",
+   "sql": "SELECT COUNT(DISTINCT T1.patient) FROM patients AS T1 INNER JOIN conditions AS T2 WHERE T2.DESCRIPTION = 'Prediabetes' AND T1.gender = 'M'",
+   "counted_table": "patients",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 741,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B22",
+   "role": "cand_many",
+   "candidate_id": "4c7b5eda497dd1f9",
+   "sql": "SELECT COUNT(T1.patient) FROM patients AS T1 INNER JOIN conditions AS T2 WHERE T2.DESCRIPTION = 'Prediabetes' AND T1.gender = 'M'",
+   "counted_table": "conditions",
+   "origin": "Gate-3 pool mutant (every COUNT(DISTINCT x) -> COUNT(x)), re-applied to the gold text: counts join rows, at or below the grain of the predicate-bearing N-side table",
+   "value_on_shipped_db": 339378,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B23",
+   "role": "cand_entity",
+   "candidate_id": "aa88115ac5cb1dfd",
+   "sql": "SELECT COUNT(DISTINCT T1.cust_id) AS per FROM customer AS T1 INNER JOIN shipment AS T2 ON T1.cust_id = T2.cust_id WHERE STRFTIME('%Y', T2.ship_date) = '2016' AND T1.state = 'CA'",
+   "counted_table": "customer",
+   "origin": "COUNT(DISTINCT customer key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 15,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B23",
+   "role": "cand_many",
+   "candidate_id": "1f2592ebe5868f61",
+   "sql": "SELECT COUNT(*) AS per FROM customer AS T1 INNER JOIN shipment AS T2 ON T1.cust_id = T2.cust_id WHERE STRFTIME('%Y', T2.ship_date) = '2016' AND T1.state = 'CA'",
+   "counted_table": "shipment",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 59,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B24",
+   "role": "cand_entity",
+   "candidate_id": "fcd03281535f6ba1",
+   "sql": "SELECT COUNT(DISTINCT T2.cust_id) FROM shipment AS T1 INNER JOIN customer AS T2 ON T1.cust_id = T2.cust_id WHERE T2.state = 'NY'",
+   "counted_table": "customer",
+   "origin": "COUNT(DISTINCT customer key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 2,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B24",
+   "role": "cand_many",
+   "candidate_id": "3680631cbf68c190",
+   "sql": "SELECT COUNT(*) FROM shipment AS T1 INNER JOIN customer AS T2 ON T1.cust_id = T2.cust_id WHERE T2.state = 'NY'",
+   "counted_table": "shipment",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 6,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B25",
+   "role": "cand_entity",
+   "candidate_id": "d264e8f314d97862",
+   "sql": "SELECT COUNT(DISTINCT T1.user_id) FROM Users AS T1 JOIN User_Searches AS T2 ON T1.user_id  =  T2.user_id WHERE T1.is_buyer  =  1",
+   "counted_table": "Users",
+   "origin": "COUNT(DISTINCT Users key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 7,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B25",
+   "role": "cand_many",
+   "candidate_id": "e820e4450da08099",
+   "sql": "SELECT count(*) FROM Users AS T1 JOIN User_Searches AS T2 ON T1.user_id  =  T2.user_id WHERE T1.is_buyer  =  1",
+   "counted_table": "User_Searches",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 11,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B26",
+   "role": "cand_entity",
+   "candidate_id": "40cd27f20f96e342",
+   "sql": "SELECT COUNT(DISTINCT T1.user_id) FROM Users AS T1 JOIN User_Searches AS T2 ON T1.user_id  =  T2.user_id WHERE T1.is_buyer  =  1",
+   "counted_table": "Users",
+   "origin": "COUNT(DISTINCT Users key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 7,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B26",
+   "role": "cand_many",
+   "candidate_id": "087aff0c79d4bcaf",
+   "sql": "SELECT count(*) FROM Users AS T1 JOIN User_Searches AS T2 ON T1.user_id  =  T2.user_id WHERE T1.is_buyer  =  1",
+   "counted_table": "User_Searches",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 11,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B27",
+   "role": "cand_entity",
+   "candidate_id": "d5bb4bedbee7acbc",
+   "sql": "SELECT COUNT(DISTINCT T2.apid) FROM routes AS T1 JOIN airports AS T2 ON T1.dst_apid  =  T2.apid WHERE T2.country  =  'Italy'",
+   "counted_table": "airports",
+   "origin": "COUNT(DISTINCT airports key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 36,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B27",
+   "role": "cand_many",
+   "candidate_id": "6ce46cf32c743045",
+   "sql": "SELECT count(*) FROM routes AS T1 JOIN airports AS T2 ON T1.dst_apid  =  T2.apid WHERE T2.country  =  'Italy'",
+   "counted_table": "routes",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 1779,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B28",
+   "role": "cand_entity",
+   "candidate_id": "794b2e6cd721eef0",
+   "sql": "SELECT COUNT(DISTINCT T2.apid) FROM routes AS T1 JOIN airports AS T2 ON T1.dst_apid  =  T2.apid WHERE T2.country  =  'Italy'",
+   "counted_table": "airports",
+   "origin": "COUNT(DISTINCT airports key) replacing the gold's outer COUNT",
+   "value_on_shipped_db": 36,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B28",
+   "role": "cand_many",
+   "candidate_id": "5a9ebd6379db5c16",
+   "sql": "SELECT count(*) FROM routes AS T1 JOIN airports AS T2 ON T1.dst_apid  =  T2.apid WHERE T2.country  =  'Italy'",
+   "counted_table": "routes",
+   "origin": "human gold (benchmark)",
+   "value_on_shipped_db": 1779,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B29",
+   "role": "cand_entity",
+   "candidate_id": "d465557bb173c2e0",
+   "sql": "SELECT COUNT(DISTINCT T2.Id) FROM badges AS T1 INNER JOIN users AS T2 ON T1.UserId = T2.Id WHERE T1.Name IN ('Supporter', 'Teacher') AND T2.Location = 'New York'",
+   "counted_table": "users",
+   "origin": "repair: COUNT(DISTINCT users.pk) via alias T2 (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 6,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B29",
+   "role": "cand_many",
+   "candidate_id": "257a243affb051a5",
+   "sql": "SELECT COUNT(DISTINCT T1.Id) FROM badges AS T1 INNER JOIN users AS T2 ON T1.UserId = T2.Id WHERE T1.Name IN ('Supporter', 'Teacher') AND T2.Location = 'New York'",
+   "counted_table": "badges",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 9,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B30",
+   "role": "cand_entity",
+   "candidate_id": "6b5cfdf95aca91ef",
+   "sql": "SELECT COUNT(DISTINCT T1.recipe_id) FROM Recipe AS T1 INNER JOIN Quantity AS T2 ON T1.recipe_id = T2.recipe_id INNER JOIN Ingredient AS T3 ON T3.ingredient_id = T2.ingredient_id WHERE T3.category = 'dairy' AND T1.servings > 10",
+   "counted_table": "Recipe",
+   "origin": "repair: COUNT(DISTINCT Recipe.pk) via alias T1 (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 33,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B30",
+   "role": "cand_many",
+   "candidate_id": "e8660650ba448a3c",
+   "sql": "SELECT COUNT(*) FROM Recipe AS T1 INNER JOIN Quantity AS T2 ON T1.recipe_id = T2.recipe_id INNER JOIN Ingredient AS T3 ON T3.ingredient_id = T2.ingredient_id WHERE T3.category = 'dairy' AND T1.servings > 10",
+   "counted_table": "Quantity",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 56,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B31",
+   "role": "cand_entity",
+   "candidate_id": "b5eb5463620150fd",
+   "sql": "SELECT COUNT(DISTINCT T1.id) FROM Dish AS T1 INNER JOIN MenuItem AS T2 ON T1.id = T2.dish_id WHERE T1.last_appeared - T1.first_appeared < 5",
+   "counted_table": "Dish",
+   "origin": "repair: COUNT(DISTINCT Dish.pk) via alias T1 (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 379089,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B31",
+   "role": "cand_many",
+   "candidate_id": "1865cc8633dc2217",
+   "sql": "SELECT COUNT(*) FROM Dish AS T1 INNER JOIN MenuItem AS T2 ON T1.id = T2.dish_id WHERE T1.last_appeared - T1.first_appeared < 5",
+   "counted_table": "MenuItem",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 542281,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B32",
+   "role": "cand_entity",
+   "candidate_id": "5eeb752d4318f49b",
+   "sql": "SELECT COUNT(DISTINCT T1.city_id) FROM city AS T1 INNER JOIN shipment AS T2 ON T1.city_id = T2.city_id WHERE T1.population > 50000 AND STRFTIME('%Y', T2.ship_date) = '2017'",
+   "counted_table": "city",
+   "origin": "repair: COUNT(DISTINCT city.pk) via alias T1 (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 340,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B32",
+   "role": "cand_many",
+   "candidate_id": "b807eea27fd02d38",
+   "sql": "SELECT COUNT(*) FROM city AS T1 INNER JOIN shipment AS T2 ON T1.city_id = T2.city_id WHERE T1.population > 50000 AND STRFTIME('%Y', T2.ship_date) = '2017'",
+   "counted_table": "shipment",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 538,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B33",
+   "role": "cand_entity",
+   "candidate_id": "5f11984c78251310",
+   "sql": "SELECT COUNT(DISTINCT T2.university_id) FROM ranking_criteria AS T1 INNER JOIN university_ranking_year AS T2 ON T1.id = T2.ranking_criteria_id WHERE T1.criteria_name = 'Award' AND T2.year BETWEEN 2005 AND 2015 AND T2.score = 0",
+   "counted_table": "university",
+   "origin": "repair: COUNT(DISTINCT university_ranking_year.university_id) (FK to university, table not joined) (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 26,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B33",
+   "role": "cand_many",
+   "candidate_id": "0b25260c6907941e",
+   "sql": "SELECT COUNT(*) FROM ranking_criteria AS T1 INNER JOIN university_ranking_year AS T2 ON T1.id = T2.ranking_criteria_id WHERE T1.criteria_name = 'Award' AND T2.year BETWEEN 2005 AND 2015 AND T2.score = 0",
+   "counted_table": "university_ranking_year",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 135,
+   "reference_label": "UNIT_ERROR"
+  },
+  {
+   "task_id": "B34",
+   "role": "cand_entity",
+   "candidate_id": "400eace8fde9e1a9",
+   "sql": "SELECT COUNT(DISTINCT T2.university_id) FROM ranking_criteria AS T1 INNER JOIN university_ranking_year AS T2 ON T1.id = T2.ranking_criteria_id WHERE T2.score = 40 AND T1.criteria_name = 'Teaching' AND T2.score = 40",
+   "counted_table": "university",
+   "origin": "repair: COUNT(DISTINCT university_ranking_year.university_id) (FK to university, table not joined) (identifier quotes removed where not needed, as in the other rewrites)",
+   "value_on_shipped_db": 31,
+   "reference_label": "NO_ERROR_ESTABLISHED"
+  },
+  {
+   "task_id": "B34",
+   "role": "cand_many",
+   "candidate_id": "9576f25163252d09",
+   "sql": "SELECT COUNT(*) FROM ranking_criteria AS T1 INNER JOIN university_ranking_year AS T2 ON T1.id = T2.ranking_criteria_id WHERE T2.score = 40 AND T1.criteria_name = 'Teaching' AND T2.score = 40",
+   "counted_table": "university_ranking_year",
+   "origin": "human gold (benchmark); read as contradicting the question (assistant reading)",
+   "value_on_shipped_db": 35,
+   "reference_label": "UNIT_ERROR"
+  }
+ ]
+}
